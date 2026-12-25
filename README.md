@@ -155,7 +155,7 @@ The core enforces:
 ## Development
 
 ```bash
-npm install         # resolves @bounded-systems/static-mcp (npm) + verbspec (JSR bridge)
+npm install         # resolves @bounded-systems/static-mcp + verbspec (both via the JSR bridge)
 npm run build       # tsc → dist/
 npm test            # node --test via tsx (server + CLI; no network)
 npm run typecheck
